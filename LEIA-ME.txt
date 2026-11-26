@@ -1,0 +1,19 @@
+Abra index.html diretamente no navegador. O arquivo contém HTML, CSS e JavaScript embutidos e não depende de servidor.
+
+Visual: logotipo e fonte extraídos do pacote fornecido, cabeçalho, busca, cards e navegação inspirados nas referências recuperadas. Cores de componentes e espaçamento são aproximações; fidelidade visual completa depende de capturas das telas originais. Os cards usam dados ilustrativos e não fotos reais.
+
+Funcionamento: busca, filtros, favoritos, perfis de demonstração, edição de ofertas, pedidos e cálculo do resultado da venda em localStorage. O login é somente uma troca de perfil local, sem autenticação real. Dados compartilhados no mesmo navegador. Use dados fictícios. Login e catálogo do FOP não estão conectados. Nenhuma alegação de paridade com todos os serviços Android.
+
+O original FOP_REA não foi editado. Logotipo FOP continua pertencendo a seus titulares. A inclusão neste protótipo local segue a solicitação de preservar o visual do pacote fornecido e não concede licença de redistribuição pública. Roboto Condensed é Apache 2.0, Copyright 2011 Google Inc.
+
+Validação: sintaxe JavaScript, Chrome desktop 1280×900 e celular 390×844, ausência de overflow horizontal, favorito, criação de pedido, baixa de estoque, troca de perfis, conclusão de venda e saldo de R$ 180. Recarregamento persistiu os dados. Comparação dinâmica com Android ainda pendente por pacote split incompleto. Capturas em desktop.png e celular.png.
+
+
+Aba Vídeos
+Feed vertical com encaixe por vídeo, reprodução por toque, controle de som, favorito e acesso à oferta/pedido. No desktop use os botões de seta ou o teclado. No celular deslize.
+
+Para adicionar um vídeo, escolha o perfil vendedor Ana (ou crie seu perfil e sua oferta). Em Vídeos, use Publicar vídeo, escolha a oferta e selecione MP4/WebM compatível. Limite de 60 segundos e 40 MB. O arquivo é guardado em IndexedDB deste navegador; não é enviado ao FOP nem compartilhado com outros dispositivos. Abrir em outro navegador ou mover o HTML pode alterar o acesso aos dados locais.
+
+Os dois vídeos iniciais são animações ilustrativas próprias, incorporadas no HTML. Os vídeos enviados substituem a demonstração da oferta. Links HTTPS diretos para vídeo também podem ser informados ao editar uma oferta, sujeitos à disponibilidade e codecs do servidor remoto.
+
+Testes da aba Vídeos no Chrome: reprodução, pausa ao sair da área visível, envio de WebM pela seleção de arquivo, vínculo com oferta, persistência após recarregar e layout a 390 px sem overflow. Capturas em videos-celular.png e videos-desktop.png.
